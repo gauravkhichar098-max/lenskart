@@ -1,0 +1,1145 @@
+#tel
+{
+    width: 100%;
+    height: 5vh;
+    background-color: orange;
+    padding-top: 1vh;
+    color: white;
+    top: 0%;
+    position: sticky;
+}
+#menu
+{
+    width:100%;
+    height:6vh;
+    background-color: #0F172A;
+    color: white;
+    padding-top: 1vh;
+    padding-left: 2vw;
+    display: flex;
+    gap: 2vw;
+    top:5%;
+    position: sticky;
+}
+#menu1
+{
+    font-size: 2vw;
+}
+#menu5>input
+{
+    color:black;
+    width: 10vw;
+}
+/*@media screen and (max-width:600px) {
+    input
+{
+    width: 15vw;
+}    
+}*/
+#main
+{
+    width:100%;
+    height: 40vh;
+    background-color: white;
+    padding-left: 2vw;
+    padding-top: 2vh;
+    border-radius: 20px;
+    display: flex;
+}
+#main1
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    border-radius: 10px;
+}
+#main2
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#main3
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#hover
+{
+    display: none;
+}
+#menu2
+{
+    cursor: pointer;
+}
+@media screen and (max-width:550px) {
+    #menu2,#menu3,#menu4
+    {
+        font-size: 2vw;
+    }
+}
+#menu2:hover #hover
+{
+    display: block;
+    cursor: pointer;
+    position:absolute;
+    margin-top: 2vh;
+    margin-left: -6vw;
+}
+@media screen and (max-width:500px) {
+    #menu2:hover #hover
+    {
+        margin-left: -7vw;
+    }
+}
+#main1a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius: 50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#main1a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#main1b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius:50px;
+}
+#main1b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#main1c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius:50px;
+}
+#main1c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#main2a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius:50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#main2a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#main2b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius:50px;
+}
+#main2b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#main2c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius:50px;
+}
+#main2c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#main3a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius:50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#main3a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#main3b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius:50px;
+}
+#main3b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#main3c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius:50px;
+}
+#main3c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius:50px;
+}
+#menu3
+{
+    cursor: pointer;
+}
+#sun
+{
+    width: 95vw;
+    height: 40vh;
+    background-color: white;
+    margin-top: 2vh;
+    position: absolute;
+    margin-left: -17vw;
+    display: flex;
+    border-radius: 20px;
+    padding-top: 2vh;
+}
+@media screen and (max-width:810px) {
+    #sun
+    {
+        margin-left: -20vw;
+    }
+}
+@media screen and (max-width:600px) {
+    #sun
+    {
+        margin-left: -25vw;
+    }
+}
+@media screen and (max-width:640px) {
+    .m1
+    {
+        font-size: 2vw;
+    }
+    .m
+    {
+        font-size: 2vw;
+    }
+}
+#sun1
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    border-radius: 10px;
+}
+#sun2
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#sun3
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#sun1a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius: 50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#sun1a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sun1b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sun1b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sun1c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sun1c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sun2a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius: 50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#sun2a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sun2b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sun2b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sun2c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sun2c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sun3a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius: 50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#sun3a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sun3b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sun3b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sun3c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sun3c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#hover1
+{
+    display: none;
+}
+#menu3:hover #hover1
+{
+    display: block;
+}
+@media screen and (max-width:500px) {
+    #menu3:hover #hover1
+    {
+        margin-left: -2vw;
+    }
+}
+#sp
+{
+    width: 95vw;
+    height: 40vh;
+    background-color: white;
+    margin-top: 2vh;
+    position: absolute;
+    margin-left: -28.5vw;
+    display: flex;
+    border-radius: 20px;
+    padding-top: 2vh;
+}
+@media screen and (max-width:920px) {
+    #sp
+    {
+        margin-left: -30vw;
+    }
+}
+@media screen and (max-width:850px)
+{
+    #sp
+    {
+        margin-left: -32vw;
+    }
+}
+@media screen and (max-width:800px) {
+    #sp
+    {
+        margin-left: -34vw;
+    }
+}
+@media screen and (max-width:720px)
+{
+    #sp
+    {
+        margin-left:-36.5vw;
+    }
+    #sun
+    {
+        margin-left:-21vw;
+    }
+}
+@media screen and (max-width:650px) {
+    #sp
+    {
+        margin-left:-39vw;
+    }
+    #sun
+    {
+        margin-left: -22vw;
+    }
+}
+@media screen and (max-width:603px) {
+    #sp
+    {
+        margin-left: -41vw;
+    }
+    #sun
+    {
+        margin-left:-23vw;
+    }
+}
+@media screen and (max-width:570px) {
+    #sp
+    {
+        margin-left: -43vw;
+    }
+    #sun
+    {
+        margin-left:-24.5vw;
+    }
+}
+@media screen and (max-width:550px) {
+    #sp
+    {
+        margin-left: -37vw;
+    }
+    #sun
+    {
+        margin-left:-20vw;
+    }
+}
+@media screen and (max-width:500px)
+{
+    #sp
+    {
+        margin-left: -34vw;
+    }
+}
+#sp1
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    border-radius: 10px;
+}
+#sp2
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#sp3
+{
+    width: 30vw;
+    height: 35vh;
+    background-color: whitesmoke;
+    color: black;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#sp1a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius: 50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#sp1a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sp1b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sp1b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sp1c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sp1c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sp2a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius: 50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#sp2a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sp2b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sp2b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sp2c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sp2c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sp3a
+{
+    margin-top: 2vh;
+    display: flex;
+    background-color: antiquewhite;
+    border-radius: 50px;
+    box-shadow:1px 5px 2px 2px black;
+}
+#sp3a>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sp3b
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sp3b>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#sp3c
+{
+    margin-top: 2vh;
+    display: flex;
+    border-radius: 50px;
+}
+#sp3c>img
+{
+    width: 8.5vw;
+    height: 8vh;
+    border-radius: 50px;
+}
+#menu4
+{
+    cursor: pointer;
+}
+#hover2
+{
+    display: none;
+}
+#menu4:hover #hover2
+{
+    display: block;
+}
+@media screen and (max-width:500px) {
+    #menu4:hover #hover2
+    {
+        margin-left: -3vw;
+    }
+}.m
+{
+    font-size: 1.3vw;
+}
+.m1
+{
+    font-size: 1.3vw;
+}
+@media screen and (max-width:700px) {
+    .m
+    {
+        font-size: 1.6vw;
+    }
+    .m1
+    {
+        font-size: 1.4vw;
+    }
+}
+@media screen and (max-width:600px) {
+    .m
+    {
+        font-size: 1.8vw;
+    }
+    .m1
+    {
+        font-size: 1.6vw;
+    }
+}
+@media screen and (max-width:500px) {
+    .m
+    {
+        font-size: 2.2vw;
+    }
+    .m1
+    {
+        font-size: 2vw;
+    }
+}
+#main1b:hover
+{
+    background-color:black;
+    color: white;
+}
+#main1c:hover
+{
+    background-color:black;
+    color: white;
+}
+#main2b:hover
+{
+    background-color:black;
+    color: white;
+}
+#main2c:hover
+{
+    background-color:black;
+    color: white;
+}
+#main3b:hover
+{
+    background-color:black;
+    color: white;
+}
+#main3c:hover
+{
+    background-color:black;
+    color: white;
+}
+#sun1b:hover
+{
+    background-color:black;
+    color: white;
+}
+#sun1c:hover
+{
+    background-color:black;
+    color: white;
+}
+#sun2b:hover
+{
+    background-color:black;
+    color: white;
+}
+#sun2c:hover
+{
+    background-color:black;
+    color: white;
+}
+#sun3b:hover
+{
+    background-color:black;
+    color: white;
+}
+#sun3c:hover
+{
+    background-color:black;
+    color: white;
+}
+#sp1b:hover
+{
+    background-color:black;
+    color: white;
+}
+#sp1c:hover
+{
+    background-color:black;
+    color: white;
+}
+#sp2b:hover
+{
+    background-color:black;
+    color: white;
+}
+#sp2c:hover
+{
+    background-color:black;
+    color: white;
+}
+#sp3b:hover
+{
+    background-color:black;
+    color: white;
+}
+#sp3c:hover
+{
+    background-color:black;
+    color: white;
+}#signin>img
+{
+    width: 40vw;
+    height: 25vh;
+    border-radius: 10px 10px 0px 0px;
+}
+#em
+{
+    width: 15vw;
+    border-radius: 10px;
+    margin-left: 5vw;
+}
+.btn
+{
+    color: black;
+}
+.btn:hover
+{
+    background-color: black;
+    color: white;
+}
+#profile
+{
+    cursor: pointer;
+}
+#signin
+{
+    width: 40vw;
+    height: 50vh;
+    background-color: orange;
+    border-radius: 10px;
+    display: none;
+    
+}
+#profile:hover #signin
+{
+    display: block;
+    position: absolute;
+    left: 50%;
+    margin-top: 2vh;
+}
+#bag
+{
+    cursor: pointer;
+}
+#op
+{
+    width: 32vw;
+    height: 20vh;
+    background-color: whitesmoke;
+    top: 11%;
+    left: 50%;
+    position: absolute;
+    border-radius: 10px;
+    box-shadow: 5px 5px 3px 3px black;
+    display: none;
+    padding-left: 2vw;
+}
+#cl
+{
+    cursor: pointer;
+}
+#cp
+{
+    cursor: pointer;
+    float: right;
+}
+#banner
+{
+    width: 100%;
+    height: 16vh;
+}
+#banner>img
+{
+    width: 100%;
+    height: 16vh;
+}
+#product
+{
+    width: 100%;
+    height: 55vh;
+    background-color: antiquewhite;
+    padding-top: 5vh;
+    padding-left: 3vw;
+    display: flex;
+}
+#product1
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product1>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product1>img:hover
+{
+    animation: avaitor1a 1s 1 linear;
+}
+@keyframes avaitor1a {
+    0%{transform: rotateY(180deg);}
+}
+#product2
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product2>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product2>img:hover
+{
+    animation: avaitor2 1s 1 linear;
+}
+@keyframes avaitor2 {
+    0%{transform: rotateY(180deg);}
+}
+#product3
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product3>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product3>img:hover
+{
+    animation: avaitor3 1s 1 linear;
+}
+@keyframes avaitor3 {
+    0%{transform: rotateY(180deg);}
+}
+#productA
+{
+    width: 100%;
+    height: 60vh;
+    background-color: antiquewhite;
+    padding-top: 6vh;
+    padding-left: 3vw;
+    display: flex;
+}
+#product4
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product4>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product4>img:hover
+{
+    animation: avaitor4 1s 1 linear;
+}
+@keyframes avaitor4 {
+    0%{transform: rotateY(180deg);}
+}
+#product5
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product5>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product5>img:hover
+{
+    animation: avaitor5 1s 1 linear;
+}
+@keyframes avaitor5 {
+    0%{transform: rotateY(180deg);}
+}
+#product6
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product6>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product6>img:hover
+{
+    animation: avaitor6 1s 1 linear;
+}
+@keyframes avaitor6 {
+    0%{transform: rotateY(180deg);}
+}
+#productB
+{
+    width: 100%;
+    height: 60vh;
+    background-color: antiquewhite;
+    padding-top: 3vh;
+    padding-left: 3vw;
+    display: flex;
+}
+#product7
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product7>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product7>img:hover
+{
+    animation: avaitor7 1s 1 linear;
+}
+@keyframes avaitor7 {
+    0%{transform: rotateY(180deg);}
+}
+#product8
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product8>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product8>img:hover
+{
+    animation: avaitor8 1s 1 linear;
+}
+@keyframes avaitor8 {
+    0%{transform: rotateY(180deg);}
+}
+#product9
+{
+    width: 28vw;
+    height: 50vh;
+    background-color: white;
+    margin-left: 2vw;
+    border-radius: 10px;
+}
+#product9>img
+{
+    width: 28vw;
+    height: 25vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#product9>img:hover
+{
+    animation: avaitor9 1s 1 linear;
+}
+@keyframes avaitor9 {
+    0%{transform: rotateY(180deg);}
+}
+#op1
+{
+    width: 25vw;
+    height: 45vh;
+    background-color: black;
+    color: white;
+    top: 11%;
+    left: 50%;
+    position: absolute;
+    border-radius: 10px;
+    box-shadow: 5px 5px 3px 3px black;
+    display: none;
+    padding-left:1vw;
+    overflow-y: auto;
+}
+#footer
+{
+    width:100%;
+    height: 50vh;
+    background-color: #0A0F4F;
+    padding-top: 5vh;
+    padding-left: 5vw;
+    color: white;
+}
+@media screen and (max-width:900px) {
+    #footer
+    {
+        height: 60vh;
+    }
+}
+#footer1
+{
+    width: 100%;
+    height: 40vh;
+    background-color: #0A0F4F;
+    padding-top: 2vh;
+    padding-left: 5vw;
+    display: flex;
+}
+#footer1a
+{
+    width: 25vw;
+    height: 25vh;
+    background-color: #0A0F4F;
+    color: white;
+}
+#footer1b
+{
+    width: 30vw;
+    height: 25vh;
+    background-color: #0A0F4F;
+    margin-left: 2vw;
+    color: white;
+}
+#footer1c
+{
+    width: 30vw;
+    height: 25vh;
+    background-color: #0A0F4F;
+    margin-left: 2vw;
+    color:white;
+}
